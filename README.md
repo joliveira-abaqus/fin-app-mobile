@@ -24,7 +24,7 @@ npx expo start
 1. Com o iPhone na mesma rede Wi-Fi do computador, abra a **Câmera** do iPhone e escaneie o QR code exibido no terminal (ou abra o Expo Go e use a lista de projetos recentes).
 2. O app abre no Expo Go. Na tela de login, digite a senha `123456` e toque em **Acessar**.
 
-Se o iPhone não estiver na mesma rede, use `npx expo start --tunnel`.
+Se o iPhone não estiver na mesma rede, use `npx expo start --tunnel` (pode exigir login numa conta Expo gratuita: `npx expo login`).
 Para visualizar no navegador: `npx expo start --web`.
 
 ## Estrutura

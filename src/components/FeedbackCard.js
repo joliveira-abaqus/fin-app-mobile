@@ -49,7 +49,7 @@ export default function FeedbackCard() {
             <Pressable
               key={r.value}
               accessibilityRole="radio"
-              accessibilityState={{ selected: isSelected }}
+              accessibilityState={{ checked: isSelected }}
               accessibilityLabel={r.label.replace('\n', ' ')}
               testID={`rating-${r.value}`}
               onPress={() => setRating(r.value)}

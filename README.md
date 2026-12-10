@@ -8,9 +8,10 @@ Usado em sessões de demonstração do [Devin](https://devin.ai). **Não há bac
 | Tela | O que funciona |
 | --- | --- |
 | Login | Senha local fixa **`123456`** → botão "Acessar" leva à home |
-| Home | Ícone de olho revela saldo/limite fictícios; atalho **Detran** abre a tela de veículos. Demais itens são estáticos |
+| Home | Ícone de olho revela saldo/limite fictícios; atalhos **Detran** e **iFood** abrem suas respectivas telas. Demais itens são estáticos |
 | Feedback (card na home) | 5 emojis, comentário opcional (0/140), "Enviar avaliação" habilita ao escolher nota e mostra confirmação |
 | Detran | Lista mockada de veículos; lixeira remove o item localmente; botões mostram um aviso de protótipo |
+| iFood | Lista mockada de restaurantes (nome, categoria, tempo, avaliação e taxa); tocar em um restaurante ou nos botões exibe aviso de protótipo |
 
 ## Como rodar
 
@@ -30,11 +31,11 @@ Para visualizar no navegador: `npx expo start --web`.
 ## Estrutura
 
 ```
-App.js              # NavigationContainer + stack (Login → Home → Detran)
-src/screens/        # LoginScreen, HomeScreen, DetranScreen
+App.js              # NavigationContainer + stack (Login → Home → Detran / IFood)
+src/screens/        # LoginScreen, HomeScreen, DetranScreen, IFoodScreen
 src/components/     # Header, cards, carrossel, feedback, tab bar, logos recriados, toast
-src/mocks/          # Usuário, conta, atalhos, veículos e opções de avaliação
+src/mocks/          # Usuário, conta, atalhos, veículos, restaurantes (iFood) e opções de avaliação
 src/theme/colors.js # Paleta (laranja #EC7000, azuis #0018A8 / #1060EB)
 ```
 
-Os logos do Itaú e da Fiat são recriados com texto/estilo aproximado (sem arquivos de marca).
+Os logos do Itaú, da Fiat e do iFood são recriados com texto/estilo aproximado (sem arquivos de marca).

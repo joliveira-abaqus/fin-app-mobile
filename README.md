@@ -14,7 +14,7 @@ Usado em sessões de demonstração do [Devin](https://devin.ai). **Não há bac
 
 ## Como rodar
 
-Pré-requisitos: Node.js 20+ e o app **Expo Go** instalado no iPhone (App Store).
+Pré-requisitos: Node.js 22.13+ (ou 24.3+, exigido pelo Expo SDK 58) e o app **Expo Go** instalado no iPhone (App Store).
 
 ```bash
 npm install

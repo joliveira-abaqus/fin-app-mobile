@@ -4,6 +4,7 @@ import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import DetranScreen from './src/screens/DetranScreen';
 import HomeScreen from './src/screens/HomeScreen';
+import IFoodScreen from './src/screens/IFoodScreen';
 import LoginScreen from './src/screens/LoginScreen';
 
 const Stack = createNativeStackNavigator();
@@ -17,6 +18,7 @@ export default function App() {
           <Stack.Screen name="Login" component={LoginScreen} />
           <Stack.Screen name="Home" component={HomeScreen} />
           <Stack.Screen name="Detran" component={DetranScreen} />
+          <Stack.Screen name="IFood" component={IFoodScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaProvider>

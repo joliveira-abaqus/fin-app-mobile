@@ -1,0 +1,17 @@
+export const colors = {
+  orange: '#EC7000',
+  orangeDark: '#FF6200',
+  blue: '#0033FF',
+  blueItau: '#0018A8',
+  blueLight: '#1060EB',
+  navy: '#000D3D',
+  white: '#FFFFFF',
+  background: '#F0F1F3',
+  text: '#1D1D1F',
+  textMuted: '#55565A',
+  border: '#D3D5D9',
+  disabled: '#D1D2D4',
+  disabledText: '#9A9B9F',
+  fiatRed: '#E3001B',
+  warning: '#FFC700',
+};
